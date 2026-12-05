@@ -1,2 +1,1 @@
-# makefun-entries
-make.fun bounty entries by @mbahkung
+make.fun entries by @mbahkung
